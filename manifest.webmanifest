@@ -1,0 +1,15 @@
+{
+  "name": "Kakeibo – Haushaltsbuch",
+  "short_name": "Kakeibo",
+  "lang": "de",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#1f3a63",
+  "theme_color": "#1f3a63",
+  "icons": [
+    {"src": "icon-192.png", "sizes": "192x192", "type": "image/png"},
+    {"src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable"}
+  ]
+}
